@@ -7,7 +7,9 @@ import time
 BACKEND_URL = "http://localhost:8000"
 
 # ---------------- PAGE CONFIG ----------------
-st.set_page_config(page_title="Visionary AI | Azure", page_icon="🔹", layout="centered")
+st.set_page_config(
+    page_title="AI Chatbot and Image generation", page_icon="🔹", layout="centered"
+)
 
 
 # ---------------- DEFAULT DARK THEME WITH AZURE ACCENTS ----------------
@@ -140,7 +142,7 @@ for idx, item in enumerate(st.session_state.history):
             st.download_button(
                 label="📥 Download Asset",
                 data=img_bytes_io.getvalue(),
-                file_name=f"visionary_dark_{idx}.png",
+                file_name=f"image{idx}.png",
                 mime="image/png",
                 use_container_width=True,
             )
